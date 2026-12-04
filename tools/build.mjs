@@ -2,7 +2,10 @@
 // Build a modpack: pack each listed mod from Blockhaven-Mods with bhmod, check its
 // version and the pack's game/mod-API ranges, then zip everything for players.
 //
-//   node tools/build.mjs [pack] [--mods <Blockhaven-Mods checkout>] [--bhmod <Modding-Support checkout>] [--out dist]
+//   node tools/build.mjs [pack] [--publish] [--mods <Blockhaven-Mods checkout>] [--bhmod <Modding-Support checkout>] [--out dist]
+//
+// --publish also adds the pack to repository/ and rewrites repository/index.json, the
+// catalog the launcher's Browse page reads. To publish a changed pack, bump its version.
 //
 // Output: dist/<id>-<version>.zip containing modpack.json, INSTALL.txt and
 // mods/<id>-<version>.bhmod for every mod in the pack.
@@ -14,6 +17,8 @@ import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
+const doPublish = args.includes('--publish');
+if (doPublish) args.splice(args.indexOf('--publish'), 1);
 const opt = (name, def) => { const i = args.indexOf(name); if (i < 0) return def; const v = args[i + 1]; args.splice(i, 2); return v; };
 const find = (list, marker) => list.filter(Boolean).map((p) => path.resolve(root, p)).find((p) => fs.existsSync(path.join(p, marker)));
 const modsRepo = find([opt('--mods'), process.env.BLOCKHAVEN_MODS, '../Blockhaven-Mods', '../blockhaven-mods'], 'mods');
@@ -83,3 +88,15 @@ const zipPath = path.join(out, `${pack.id}-${pack.version}.zip`);
 zip.writeZip(zipPath);
 fs.rmSync(work, { recursive: true, force: true });
 console.log(`Wrote ${path.relative(root, zipPath)} (${(fs.statSync(zipPath).size / 1024).toFixed(0)} KB)`);
+if (doPublish) {
+  const repository = req('./lib/repository.js');
+  const repoDir = path.join(root, 'repository');
+  const r = repository.publish(repoDir, zipPath);
+  console.log(`${r.status === 'published' ? 'Published' : 'Already published (unchanged):'} ${r.id} ${r.version}`);
+  const idx = repository.writeIndex(repoDir, {
+    name: 'Blockhaven-Modpacks',
+    description: 'Modpacks for Minecraft 2 "Blockhaven".',
+    homepage: 'https://github.com/Will-Is-Awesome/Blockhaven-Modpacks',
+  });
+  console.log(`Catalog: ${idx.modpacks.length} modpack(s) in repository/index.json`);
+}

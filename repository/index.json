@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "name": "Blockhaven-Modpacks",
+  "description": "Modpacks for Minecraft 2 \"Blockhaven\".",
+  "homepage": "https://github.com/Will-Is-Awesome/Blockhaven-Modpacks",
+  "mods": [],
+  "modpacks": [
+    {
+      "id": "haven_unbound",
+      "name": "Haven Unbound",
+      "description": "A kitchen-sink pack for Blockhaven: metals and better tools, farming and cooking, new stone and wood, lanterns and wild flowers, a little magic, waystones, brass machines, compressed blocks, tree felling and vein mining, a minimap, survival gear, a builder's wand and lifts.",
+      "authors": [
+        "Haven Unbound contributors"
+      ],
+      "license": "MIT",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "gameVersions": ">=2.3.0",
+          "modApi": "^1.1.0",
+          "mods": [
+            {
+              "id": "deepvein_ores",
+              "version": "^1.0.0"
+            },
+            {
+              "id": "forgewright",
+              "version": "^1.0.0"
+            },
+            {
+              "id": "hearthside_kitchen",
+              "version": "^1.0.0"
+            },
+            {
+              "id": "masons_palette",
+              "version": "^1.0.0"
+            },
+            {
+              "id": "timberwright",
+              "version": "^1.0.0"
+            },
+            {
+              "id": "lumen_lanterns",
+              "version": "^1.0.0"
+            },
+            {
+              "id": "verdant_wilds",
+              "version": "^1.0.0"
+            },
+            {
+              "id": "runic_arcana",
+              "version": "^1.0.0"
+            },
+            {
+              "id": "wayfarer_stones",
+              "version": "^1.0.0"
+            },
+            {
+              "id": "brassworks",
+              "version": "^1.0.0"
+            },
+            {
+              "id": "compact_blocks",
+              "version": "^1.0.0"
+            },
+            {
+              "id": "feller_and_vein",
+              "version": "^1.0.0"
+            },
+            {
+              "id": "cartographer_hud",
+              "version": "^1.0.0"
+            },
+            {
+              "id": "survivalist_kit",
+              "version": "^1.0.0"
+            },
+            {
+              "id": "builders_wand",
+              "version": "^1.0.0"
+            },
+            {
+              "id": "lift_blocks",
+              "version": "^1.0.0"
+            }
+          ],
+          "url": "modpacks/haven_unbound/haven_unbound-1.0.0.zip",
+          "sha256": "82f3c8c6957d783a39d85fa2970c60655a38ac3ffdc56d3327f2a8f5d7c87b2d",
+          "size": 212227
+        }
+      ]
+    }
+  ]
+}

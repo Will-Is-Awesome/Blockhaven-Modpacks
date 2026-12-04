@@ -36,8 +36,12 @@ A suggested path through the pack:
 
 #### Installing
 
-1. Download `haven_unbound-1.0.0.zip`, or build it (see below). There's no need to unzip it.
-2. In the Blockhaven launcher (0.2.0 or newer), go to **Installations › Import modpack** and choose the zip.
+**From the launcher (0.3.0 or newer):** open **Browse › Modpacks** and choose **Install** on Haven Unbound. The launcher downloads it from this repository and creates a "Haven Unbound" installation.
+
+**From a file (0.2.0 or newer):**
+
+1. Download `repository/modpacks/haven_unbound/haven_unbound-1.0.0.zip`, or build it (see below). There's no need to unzip it.
+2. In the Blockhaven launcher, go to **Installations › Import modpack** and choose the zip.
 3. Choose **Install as new installation**. The launcher picks a game version that can run the pack and creates a "Haven Unbound" installation.
 4. Press Play.
 
@@ -64,6 +68,16 @@ Before writing the zip, the script checks each mod in the pack:
 - its version is inside the pack's range
 - it supports every game version and mod API version the pack allows
 - its required dependencies are also in the pack
+
+### Publishing
+
+```bash
+node tools/build.mjs --publish
+```
+
+This adds the built pack to `repository/` and rewrites `repository/index.json`. That catalog is what
+the launcher's **Browse › Modpacks** reads from this repository's `main` branch. A published pack
+version never changes, so bump `version` in `modpack.json` before publishing changes.
 
 ## The modpack.json format
 

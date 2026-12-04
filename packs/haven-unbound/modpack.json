@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "haven_unbound",
+  "name": "Haven Unbound",
+  "version": "1.0.0",
+  "description": "A kitchen-sink pack for Blockhaven: metals and better tools, farming and cooking, new stone and wood, lanterns and wild flowers, a little magic, waystones, brass machines, compressed blocks, tree felling and vein mining, a minimap, survival gear, a builder's wand and lifts.",
+  "authors": [
+    "Haven Unbound contributors"
+  ],
+  "license": "MIT",
+  "gameVersions": ">=2.3.0",
+  "modApi": "^1.1.0",
+  "source": {
+    "repository": "https://github.com/Will-Is-Awesome/Blockhaven-Mods",
+    "path": "mods"
+  },
+  "mods": [
+    {
+      "id": "deepvein_ores",
+      "version": "^1.0.0"
+    },
+    {
+      "id": "forgewright",
+      "version": "^1.0.0"
+    },
+    {
+      "id": "hearthside_kitchen",
+      "version": "^1.0.0"
+    },
+    {
+      "id": "masons_palette",
+      "version": "^1.0.0"
+    },
+    {
+      "id": "timberwright",
+      "version": "^1.0.0"
+    },
+    {
+      "id": "lumen_lanterns",
+      "version": "^1.0.0"
+    },
+    {
+      "id": "verdant_wilds",
+      "version": "^1.0.0"
+    },
+    {
+      "id": "runic_arcana",
+      "version": "^1.0.0"
+    },
+    {
+      "id": "wayfarer_stones",
+      "version": "^1.0.0"
+    },
+    {
+      "id": "brassworks",
+      "version": "^1.0.0"
+    },
+    {
+      "id": "compact_blocks",
+      "version": "^1.0.0"
+    },
+    {
+      "id": "feller_and_vein",
+      "version": "^1.0.0"
+    },
+    {
+      "id": "cartographer_hud",
+      "version": "^1.0.0"
+    },
+    {
+      "id": "survivalist_kit",
+      "version": "^1.0.0"
+    },
+    {
+      "id": "builders_wand",
+      "version": "^1.0.0"
+    },
+    {
+      "id": "lift_blocks",
+      "version": "^1.0.0"
+    }
+  ],
+  "profile": {
+    "name": "Haven Unbound",
+    "version": "latest-release"
+  }
+}

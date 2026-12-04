@@ -65,14 +65,15 @@ ${pack.description}
 
 Needs Blockhaven ${pack.gameVersions} (mod API ${pack.modApi}).
 
-How to install
-1. In the Blockhaven launcher, create a profile (for example "${pack.profile?.name || pack.name}")
-   using the latest release.
-2. Open Mods for that profile and choose "+ Add mods".
-3. Select every .bhmod file in this zip's "mods" folder.
-4. Play. The launcher loads the mods in dependency order.
+How to install (launcher 0.2.0 or newer)
+1. In the Blockhaven launcher, open Installations and choose "Import modpack".
+2. Pick this zip file (no need to unzip it) and choose "Install as new installation".
+3. Play. The launcher picks a compatible game version and loads the mods in dependency order.
 
-Or copy the .bhmod files into the profile's "mods" folder by hand.
+To update later, import a newer zip of the pack and choose "Update".
+
+Older launchers: unzip this file, create an installation on the latest release, then
+in Mods choose "+ Add mods" and select every .bhmod file in the "mods" folder.
 
 Mods in this pack
 ${list}

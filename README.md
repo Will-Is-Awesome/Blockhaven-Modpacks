@@ -36,10 +36,14 @@ A suggested path through the pack:
 
 #### Installing
 
-1. Download `haven_unbound-1.0.0.zip` (or build it, below) and unzip it.
-2. In the Blockhaven launcher, create a profile that uses the latest release.
-3. Open **Mods** for that profile, choose **+ Add mods**, and select every `.bhmod` file in the zip's `mods` folder.
+1. Download `haven_unbound-1.0.0.zip`, or build it (see below). There's no need to unzip it.
+2. In the Blockhaven launcher (0.2.0 or newer), go to **Installations › Import modpack** and choose the zip.
+3. Choose **Install as new installation**. The launcher picks a game version that can run the pack and creates a "Haven Unbound" installation.
 4. Press Play.
+
+To update, import a newer zip of the pack: choose **Update** in the import dialog, or **Mods › Update pack…**. Mods you added yourself, and pack mods you turned off, are left as they are.
+
+With an older launcher, unzip the file, create an installation on the latest release, and add every `.bhmod` from the zip's `mods` folder with **Mods › + Add mods**.
 
 ## Building a pack
 
@@ -84,11 +88,12 @@ Before writing the zip, the script checks each mod in the pack:
 | `gameVersions`, `modApi` | Semver ranges the whole pack supports. Every mod must support all of them. |
 | `source` | Where the mods' source folders live. |
 | `mods` | Mod ids and the versions the pack accepts. Load order comes from each mod's dependencies, not from this list. |
-| `profile` | Suggested launcher profile settings. |
+| `profile` | Settings for the installation the launcher creates: `name`, `version` (`latest-release` or a version id), `icon`, `memoryMb`. |
 
-The launcher has no modpack support of its own yet. For now the zip is a set of
-`.bhmod` files to add to a profile, and `modpack.json` inside the zip records what
-the pack contains.
+The launcher reads this file when importing a pack. The full format, and how
+installing, updating and exporting work, is in the launcher's
+[docs/modpack-format.md](https://github.com/Will-Is-Awesome/Minecraft-2-Launcher/blob/main/docs/modpack-format.md).
+The launcher can also export any installation as a pack in this format.
 
 ## License
 

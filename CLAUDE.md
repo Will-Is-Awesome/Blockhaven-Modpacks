@@ -21,7 +21,10 @@ game and mod API versions, dependencies present.
 Once a change to `repository/` is merged to `main`, players get it. A published pack version never
 changes; bump `version` in `modpack.json` first. The pack needs the mod versions it names to be
 published in Blockhaven-Mods, so merge that repository first or together. Pack 1.0.0 serves game
-2.4.0 and 2.0.0 serves game 2.5; keep both.
+2.4.0, 2.0.0 serves game 2.5.0 and 2.1.0 serves game 2.5.1 and newer; keep them all.
+`packs/haven-unbound/modpack.json` holds only the newest version; older ones live on in
+`repository/`. The pack names a mod range per mod: `^2.1.0` for mods that have a 2.1 version,
+`^2.0.0` for the four that stay at 2.0.0.
 
 ## The whole project
 

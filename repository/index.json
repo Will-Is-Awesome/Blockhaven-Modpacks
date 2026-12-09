@@ -15,6 +15,80 @@
       "license": "MIT",
       "versions": [
         {
+          "version": "2.1.1",
+          "gameVersions": ">=2.5.1",
+          "modApi": "^1.4.0",
+          "mods": [
+            {
+              "id": "deepvein_ores",
+              "version": "^2.1.0"
+            },
+            {
+              "id": "forgewright",
+              "version": "^2.1.0"
+            },
+            {
+              "id": "hearthside_kitchen",
+              "version": "^2.1.0"
+            },
+            {
+              "id": "masons_palette",
+              "version": "^2.1.0"
+            },
+            {
+              "id": "timberwright",
+              "version": "^2.1.0"
+            },
+            {
+              "id": "lumen_lanterns",
+              "version": "^2.0.0"
+            },
+            {
+              "id": "verdant_wilds",
+              "version": "^2.0.0"
+            },
+            {
+              "id": "runic_arcana",
+              "version": "^2.1.0"
+            },
+            {
+              "id": "wayfarer_stones",
+              "version": "^2.1.0"
+            },
+            {
+              "id": "brassworks",
+              "version": "^2.1.0"
+            },
+            {
+              "id": "compact_blocks",
+              "version": "^2.0.0"
+            },
+            {
+              "id": "feller_and_vein",
+              "version": "^2.1.0"
+            },
+            {
+              "id": "cartographer_hud",
+              "version": "^2.1.0"
+            },
+            {
+              "id": "survivalist_kit",
+              "version": "^2.1.0"
+            },
+            {
+              "id": "builders_wand",
+              "version": "^2.1.0"
+            },
+            {
+              "id": "lift_blocks",
+              "version": "^2.0.0"
+            }
+          ],
+          "url": "modpacks/haven_unbound/haven_unbound-2.1.1.zip",
+          "sha256": "b0ff277c6f88a574563c54692c01416445884aec12e21bebdf9f1bd1f3a69629",
+          "size": 213913
+        },
+        {
           "version": "2.1.0",
           "gameVersions": ">=2.5.1",
           "modApi": "^1.4.0",

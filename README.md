@@ -6,7 +6,7 @@ zip for players.
 
 ## Packs
 
-### Haven Unbound 2.0.0 (`packs/haven-unbound`)
+### Haven Unbound 3.0.0 (`packs/haven-unbound`)
 
 A "kitchen sink" pack of 16 original mods from
 [Blockhaven-Mods](https://github.com/Will-Is-Awesome/Blockhaven-Mods), in the
@@ -15,7 +15,7 @@ build with richer materials, pick up a little magic, then automate with machines
 and travel between waystones. The mods add only what the game does not have, and
 use the game's own metals, crops and stones.
 
-Needs Blockhaven **2.5.0-snapshot.7 or newer** (mod API 1.3). Every mod in it is version 2.0.0.
+Needs Blockhaven **2.6 or newer** (mod API 2.0), and works alone or with friends on a server. Every mod in it is version 3.0.0.
 
 | Theme | Mods |
 | --- | --- |
@@ -39,11 +39,13 @@ A suggested path through the pack:
 
 | Pack | Game | Mods |
 | --- | --- | --- |
-| 2.0.0 | 2.5.0-snapshot.7 or newer (mod API 1.3) | the 16 mods at 2.0.0 |
+| 3.0.0 | 2.6 or newer (mod API 2.0) | the 16 mods at 3.0.0 |
+| 2.1.0, 2.1.1 | 2.5.1 to 2.5.x (mod API 1.4) | 12 mods at 2.1.x, 4 at 2.0.0 |
+| 2.0.0 | 2.5.0 (mod API 1.3) | the 16 mods at 2.0.0 |
 | 1.0.0 | 2.3 and 2.4 (mod API 1.1) | the 16 mods at 1.0.0 |
 
-Both versions stay in the catalog. The launcher installs the one that fits the
-installation's game version: pack 2.0.0 on game 2.5, pack 1.0.0 on game 2.3 or 2.4.
+All versions stay in the catalog. The launcher installs the one that fits the
+installation's game version: pack 3.0.0 on game 2.6, pack 2.1.1 on game 2.5.3, pack 1.0.0 on game 2.3 or 2.4.
 
 #### Installing
 
@@ -51,7 +53,7 @@ installation's game version: pack 2.0.0 on game 2.5, pack 1.0.0 on game 2.3 or 2
 
 **From a file (0.2.0 or newer):**
 
-1. Download `repository/modpacks/haven_unbound/haven_unbound-2.0.0.zip` (game 2.5) or `haven_unbound-1.0.0.zip` (game 2.3 and 2.4), or build it (see below). There's no need to unzip it.
+1. Download `repository/modpacks/haven_unbound/haven_unbound-3.0.0.zip` (game 2.6), `haven_unbound-2.1.1.zip` (game 2.5.1 to 2.5.x) or `haven_unbound-1.0.0.zip` (game 2.3 and 2.4), or build it (see below). There's no need to unzip it.
 2. In the Blockhaven launcher, go to **Installations › Import modpack** and choose the zip.
 3. Choose **Install as new installation**. The launcher picks a game version that can run the pack and creates a "Haven Unbound" installation.
 4. Press Play.
